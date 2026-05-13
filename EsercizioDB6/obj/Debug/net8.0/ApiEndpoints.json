@@ -1,0 +1,111 @@
+[
+  {
+    "ContainingType": "EsercizioDB6.Controllers.RubricaController",
+    "Method": "GetAll",
+    "RelativePath": "api/Rubrica/Contatti",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[EsercizioDB6.Model.Contatto, EsercizioDB6, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "EsercizioDB6.Controllers.RubricaController",
+    "Method": "Add",
+    "RelativePath": "api/Rubrica/Contatto",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "contatto",
+        "Type": "EsercizioDB6.Model.Contatto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "EsercizioDB6.Model.Contatto",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "EsercizioDB6.Controllers.RubricaController",
+    "Method": "GetById",
+    "RelativePath": "api/Rubrica/Contatto/{Id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "Id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "EsercizioDB6.Model.Contatto",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "EsercizioDB6.Controllers.RubricaController",
+    "Method": "Update",
+    "RelativePath": "api/Rubrica/Contatto/{Id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "Id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "contatto",
+        "Type": "EsercizioDB6.Model.Contatto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "EsercizioDB6.Controllers.RubricaController",
+    "Method": "Delete",
+    "RelativePath": "api/Rubrica/Contatto/{Id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "Id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
