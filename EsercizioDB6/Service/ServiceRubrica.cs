@@ -8,7 +8,7 @@ namespace EsercizioDB6.Service
         private readonly string _connettingString;
         public ServiceRubrica(IConfiguration config) 
         {
-            _connettingString = config.GetConnectionString("Sqlite") ?? ("Data Source= app.db");
+            _connettingString = config.GetConnectionString("Default") ?? ("Data Source= app.db");
             EnsureDB();
         }
         public void EnsureDB() 

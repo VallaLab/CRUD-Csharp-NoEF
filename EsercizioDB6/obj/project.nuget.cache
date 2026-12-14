@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "Wd+OGdr0vjk=",
+  "dgSpecHash": "ovQGVnpV8vY=",
   "success": true,
-  "projectFilePath": "C:\\Users\\valla\\Documents\\Valla\\Valla\\Progetti\\GitHub\\CRUD C# NO EF\\EsercizioDB6\\EsercizioDB6\\EsercizioDB6.csproj",
+  "projectFilePath": "C:\\Users\\valla\\Documents\\Valla\\Programmazione\\GitHub\\CRUD C# NO EF\\EsercizioDB6\\EsercizioDB6\\EsercizioDB6.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\valla\\.nuget\\packages\\microsoft.data.sqlite\\10.0.3\\microsoft.data.sqlite.10.0.3.nupkg.sha512",
     "C:\\Users\\valla\\.nuget\\packages\\microsoft.data.sqlite.core\\10.0.3\\microsoft.data.sqlite.core.10.0.3.nupkg.sha512",
